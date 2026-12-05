@@ -1,0 +1,31 @@
+{
+  "title": "The Interpretation Crisis in Quantum Mechanics as an Empirical Manifestation of Carrier-Free Onto-Information",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "publication_date": "2026-12-05",
+  "creators": [
+    {
+      "name": "Pankratov, Anatoly",
+      "affiliation": "Independent Researcher, Moscow, Russia",
+      "orcid": "0009-0001-2072-1599"
+    }
+  ],
+  "description": "<p>For over a century, the interpretation of quantum mechanics has remained trapped between instrumentalist agnosticism, hidden-variable substantialism, and the ontological extravagance of Everettian many-worlds proliferation. Standard metaphysical frameworks—including Ontic Structural Realism (OSR)—struggle to account for the exponential scaling of Hilbert space dimensionality (2<sup>N</sup>) relative to linear physical carriers, quantum indistinguishability, non-local Einstein–Podolsky–Rosen (EPR) correlations, and measurement collapse without smuggling in a covert material substrate ("substance-as-substrate").</p>",
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "keywords": [
+    "ontic structural realism",
+    "carrier-free onto-information",
+    "Principle of Least Action",
+    "Synchronous Onto-Initiation",
+    "quantum indistinguishability",
+    "qualia",
+    "Landauer's principle",
+    "sheaf theory",
+    "contextuality",
+    "Kolmogorov complexity",
+    "mental causation"
+  ],
+  "language": "eng",
+  "notes": "Includes bilingual LaTeX sources and compiled PDFs (English and Russian) as well as an English-Russian terminological glossary."
+}
