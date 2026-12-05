@@ -1,0 +1,31 @@
+{
+  "title": "Beyond Substance: A Theory of Carrier-Free Onto-Information and Synchronous Onto-Initiation",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "publication_date": "2026-12-03",
+  "creators": [
+    {
+      "name": "Pankratov, Anatoly",
+      "affiliation": "Independent Researcher, Moscow, Russia",
+      "orcid": "0009-0001-2072-1599"
+    }
+  ],
+  "description": "<p>This article proposes a radical turn in ontic structural realism (OSR) and the metaphysics of science, grounded in the principles of strict empiricism. The author deconstructs the classical notion of 'substance-as-substrate', demonstrating its empirical redundancy in light of quantum indistinguishability. In its place, an original two-tier architecture of regulative reality frameworks is introduced: the Logic Framework (LF), which establishes the absolute boundaries of structural consistency via the alethic meta-topology of a universal topos, and the Action Framework (AF), which operates as a total variational operator of extremal optimisation governed by the Principle of Least Action (PLA).</p><p>It is argued that the physical world is an emergent subset of carrier-free onto-information (OI) filtered through the algorithmic (Kolmogorov) complexity minimisation of the AF. The mechanism by which structure manifests within the physical chronotope is formalised through a sheaf-theoretic chain of processes: Free Onto-Complex (FOC) — Contextual Topological Invariant (CTI) — Synchronous Informational Resonance (SIR) — Synchronous Onto-Initiation (SOI), whereby OI undergoes invariant phase compaction into local parameters of mass and energy. Within the philosophy of mind, this framework deconstructs Chalmers' 'hard problem' by conceptualising qualia as an ultra-compressed cognitive macro-code optimised to the Landauer thermodynamic limit, enabling non-forceful, topological downward mental causation without violating the causal closure of the physical world.</p><p>This repository includes both the original English manuscript (submitted to <em>Humanities and Social Sciences Communications</em>) and its complete Russian translation along with a bilingual terminological glossary.</p>",
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "keywords": [
+    "ontic structural realism",
+    "carrier-free onto-information",
+    "Principle of Least Action",
+    "Synchronous Onto-Initiation",
+    "quantum indistinguishability",
+    "qualia",
+    "Landauer's principle",
+    "sheaf theory",
+    "contextuality",
+    "Kolmogorov complexity",
+    "mental causation"
+  ],
+  "language": "eng",
+  "notes": "Includes bilingual LaTeX sources and compiled PDFs (English and Russian) as well as an English-Russian terminological glossary."
+}
