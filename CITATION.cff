@@ -1,9 +1,9 @@
 cff-version: 1.2.0
 message: "If you use this work, please cite the following preprint:"
 title: "quantum-interpretation-crisis-oi"
-version: v1.0.1
+version: v1.0.0
 date-released: 2026-12-05
-doi: "10.5281/zenodo.24807938"
+doi: "10.5281/zenodo.24852725"
 url: "https://github.com"
 license: CC-BY-4.0
 authors:
@@ -22,6 +22,6 @@ preferred-citation:
   version: "v1.0.0"
   publisher:
     name: "Zenodo"
-  doi: "10.5281/zenodo.24807938"
+  doi: "10.5281/zenodo.24852725"
   url: "https://doi.org"
   notes: "Preprint"
