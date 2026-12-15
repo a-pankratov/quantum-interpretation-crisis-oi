@@ -10,9 +10,9 @@
       "orcid": "0009-0001-2072-1599"
     }
   ],
-  "description": "<p>For over a century, the interpretation of quantum mechanics has remained trapped between instrumentalist agnosticism, hidden-variable substantialism, and the ontological extravagance of Everettian many-worlds proliferation. Standard metaphysical frameworks—including Ontic Structural Realism (OSR)—struggle to account for the exponential scaling of Hilbert space dimensionality (2<sup>N</sup>) relative to linear physical carriers, quantum indistinguishability, non-local Einstein–Podolsky–Rosen (EPR) correlations, and measurement collapse without smuggling in a covert material substrate ("substance-as-substrate").</p>",
+  "description": "<p>For over a century, the interpretation of quantum mechanics has remained trapped between instrumentalist agnosticism, hidden-variable substantialism, and the ontological extravagance of Everettian many-worlds proliferation. Standard metaphysical frameworks—including Ontic Structural Realism (OSR)—struggle to account for the exponential scaling of Hilbert space dimensionality (2<sup>N</sup>) relative to linear physical carriers, quantum indistinguishability, non-local Einstein–Podolsky–Rosen (EPR) correlations, and measurement collapse without smuggling in a covert material substrate (\"substance-as-substrate\").</p>",
   "access_right": "open",
-  "license": "cc-by-4.0",
+  "license": "CC-BY-4.0",
   "keywords": [
     "ontic structural realism",
     "carrier-free onto-information",
